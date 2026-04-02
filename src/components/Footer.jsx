@@ -26,12 +26,12 @@ const Footer = () => {
             </div>
 
         </section>
-
+{/* 
         <footer className="text-light bg-dark p-2 text-center">
           <marquee>
             <h5>Developed by Kaplong Boys High School ICT Project Team © 2026. All rights reserved</h5>
           </marquee> 
-        </footer>
+        </footer> */}
 
     </div>
   )

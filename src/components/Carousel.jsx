@@ -1,6 +1,6 @@
 import React from 'react';
 import logo from './image/OIP (3).webp'
-import im from './image/OIP (7).webp'
+// import im from './image/OIP (7).webp'
 import il from './image/OIP (3).webp'
 import lo from './image/OIP (3).webp'
 
@@ -16,15 +16,15 @@ const Carousel = () => {
           <div className="carousel-inner">
 
             <div className="carousel-item active">
-              <img src={logo} />
+              <img src={logo} alt='image1' />
             </div>
 
             <div className="carousel-item">
-                 <img src={il} alt="" />
+                 <img src={il} alt="image2" />
             </div>
 
             <div className="carousel-item">
-                 <img src={lo} alt="" />
+                 <img src={lo} alt="image3" />
             </div>
 
           </div>

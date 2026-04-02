@@ -113,7 +113,7 @@ const About = () => {
             <textarea placeholder="leave comment" cols='40' rows="5"></textarea>
            </div>
        </section>
-       <marquee  direction="" className="text-danger">Committed to excellence in discipline, academics, and character development.</marquee>
+       {/* <marquee  direction="" className="text-danger">Committed to excellence in discipline, academics, and character development.</marquee> */}
    </footer>
    
 

@@ -1,8 +1,8 @@
-import logo from './logo.svg';
+// import logo from './logo.svg';
 import './App.css';
 import 'bootstrap/dist/css/bootstrap.min.css'
 import 'bootstrap/dist/js/bootstrap.min.js'
-import { BrowserRouter as Router, Routes, Route, Link} from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route} from 'react-router-dom';
 import Addproduct from './components/Addproduct';
 import Signup from './components/Signup';
 import Signin from './components/Signin';
@@ -18,7 +18,7 @@ import Academic from './components/Academic';
 import Gallery from './components/Gallery'; 
 import Students from './components/Students';
 import Teachers from './components/Teachers';
-import ShoolLife from './components/ShoolLife';
+// import ShoolLife from './components/ShoolLife';
 import SchoolLife from './components/ShoolLife';
 // import download from './image'
 

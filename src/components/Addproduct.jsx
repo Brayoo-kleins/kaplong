@@ -88,7 +88,7 @@ const Addproduct = () => {
         className='btn btn-primary form-control' />
 
       </form >
-      <marquee behavior="right" direction="">Want to sell something, add it now</marquee>
+      {/* <marquee behavior="right" direction="">Want to sell something, add it now</marquee> */}
       </div>
     </div>
   )

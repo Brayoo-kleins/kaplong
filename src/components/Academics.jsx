@@ -68,11 +68,11 @@ const Academics = () => {
         
       </div>
 
-       <footer className="text-light bg-dark p-2 text-center">
+       {/* <footer className="text-light bg-dark p-2 text-center">
           <marquee>
             <h5>School Motto: Only The Best</h5>
           </marquee> 
-        </footer>
+        </footer> */}
 
     </div>
   );

@@ -2,7 +2,7 @@ import React from "react";
 import KB1 from "./image.png";
 import dowload from "./image.png";
 import { Link } from "react-router-dom";
-import Footer from "./Footer";
+// import Footer from "./Footer";
 
 const Sports = () => {
   return (

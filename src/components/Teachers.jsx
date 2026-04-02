@@ -111,11 +111,11 @@ const Teachers = () => {
       </div>
 
       {/* FOOTER */}
-      <footer className="text-light bg-dark p-2 text-center mt-5">
+      {/* <footer className="text-light bg-dark p-2 text-center mt-5">
         <marquee>
           <h5>Kaplong Boys High School – Excellence in Teaching & Leadership</h5>
         </marquee>
-      </footer>
+      </footer> */}
 
     </div>
   );
